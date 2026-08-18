@@ -1,0 +1,4 @@
+Model,MAE,RMSE,R2
+XGBoost,9.02,12.39,0.9119
+LSTM,11.45,15.2,0.867
+Transformer,10.18,13.62,0.8935

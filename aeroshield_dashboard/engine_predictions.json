@@ -1,0 +1,4302 @@
+{
+  "1": {
+    "engine_id": 1,
+    "actual_RUL": 112.0,
+    "actual_RUL_capped": 112.0,
+    "xgb_rul": 118.96099853515625,
+    "lstm_rul": 118.061,
+    "transformer_rul": 118.961,
+    "ensemble_rul": 119.0,
+    "health_score": 95.16999816894531,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "2": {
+    "engine_id": 2,
+    "actual_RUL": 98.0,
+    "actual_RUL_capped": 98.0,
+    "xgb_rul": 118.69599914550781,
+    "lstm_rul": 117.803,
+    "transformer_rul": 118.776,
+    "ensemble_rul": 118.69999694824219,
+    "health_score": 94.95999908447266,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "3": {
+    "engine_id": 3,
+    "actual_RUL": 69.0,
+    "actual_RUL_capped": 69.0,
+    "xgb_rul": 66.84500122070312,
+    "lstm_rul": 65.97,
+    "transformer_rul": 67.004,
+    "ensemble_rul": 66.80000305175781,
+    "health_score": 53.47999954223633,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "4": {
+    "engine_id": 4,
+    "actual_RUL": 82.0,
+    "actual_RUL_capped": 82.0,
+    "xgb_rul": 87.63700103759766,
+    "lstm_rul": 86.795,
+    "transformer_rul": 87.873,
+    "ensemble_rul": 87.5999984741211,
+    "health_score": 70.11000061035156,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "5": {
+    "engine_id": 5,
+    "actual_RUL": 91.0,
+    "actual_RUL_capped": 91.0,
+    "xgb_rul": 106.88099670410156,
+    "lstm_rul": 106.083,
+    "transformer_rul": 107.193,
+    "ensemble_rul": 106.9000015258789,
+    "health_score": 85.51000213623047,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "6": {
+    "engine_id": 6,
+    "actual_RUL": 93.0,
+    "actual_RUL_capped": 93.0,
+    "xgb_rul": 100.52799987792969,
+    "lstm_rul": 99.785,
+    "transformer_rul": 100.911,
+    "ensemble_rul": 100.5,
+    "health_score": 80.41999816894531,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "7": {
+    "engine_id": 7,
+    "actual_RUL": 91.0,
+    "actual_RUL_capped": 91.0,
+    "xgb_rul": 96.89700317382812,
+    "lstm_rul": 96.221,
+    "transformer_rul": 97.349,
+    "ensemble_rul": 96.9000015258789,
+    "health_score": 77.5199966430664,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "8": {
+    "engine_id": 8,
+    "actual_RUL": 95.0,
+    "actual_RUL_capped": 95.0,
+    "xgb_rul": 94.57499694824219,
+    "lstm_rul": 93.974,
+    "transformer_rul": 95.09,
+    "ensemble_rul": 94.5999984741211,
+    "health_score": 75.66000366210938,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "9": {
+    "engine_id": 9,
+    "actual_RUL": 111.0,
+    "actual_RUL_capped": 111.0,
+    "xgb_rul": 99.15399932861328,
+    "lstm_rul": 98.638,
+    "transformer_rul": 99.728,
+    "ensemble_rul": 99.19999694824219,
+    "health_score": 79.31999969482422,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "10": {
+    "engine_id": 10,
+    "actual_RUL": 96.0,
+    "actual_RUL_capped": 96.0,
+    "xgb_rul": 105.7030029296875,
+    "lstm_rul": 105.279,
+    "transformer_rul": 106.33,
+    "ensemble_rul": 105.69999694824219,
+    "health_score": 84.55999755859375,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "11": {
+    "engine_id": 11,
+    "actual_RUL": 97.0,
+    "actual_RUL_capped": 97.0,
+    "xgb_rul": 63.57600021362305,
+    "lstm_rul": 63.249,
+    "transformer_rul": 64.249,
+    "ensemble_rul": 63.599998474121094,
+    "health_score": 50.86000061035156,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "12": {
+    "engine_id": 12,
+    "actual_RUL": 124.0,
+    "actual_RUL_capped": 124.0,
+    "xgb_rul": 86.16200256347656,
+    "lstm_rul": 85.938,
+    "transformer_rul": 86.875,
+    "ensemble_rul": 86.19999694824219,
+    "health_score": 68.93000030517578,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "13": {
+    "engine_id": 13,
+    "actual_RUL": 95.0,
+    "actual_RUL_capped": 95.0,
+    "xgb_rul": 94.50299835205078,
+    "lstm_rul": 94.385,
+    "transformer_rul": 95.248,
+    "ensemble_rul": 94.5,
+    "health_score": 75.5999984741211,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "14": {
+    "engine_id": 14,
+    "actual_RUL": 107.0,
+    "actual_RUL_capped": 107.0,
+    "xgb_rul": 111.4010009765625,
+    "lstm_rul": 111.392,
+    "transformer_rul": 112.172,
+    "ensemble_rul": 111.4000015258789,
+    "health_score": 89.12000274658203,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "15": {
+    "engine_id": 15,
+    "actual_RUL": 83.0,
+    "actual_RUL_capped": 83.0,
+    "xgb_rul": 117.6259994506836,
+    "lstm_rul": 117.724,
+    "transformer_rul": 118.414,
+    "ensemble_rul": 117.5999984741211,
+    "health_score": 94.0999984741211,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "16": {
+    "engine_id": 16,
+    "actual_RUL": 84.0,
+    "actual_RUL_capped": 84.0,
+    "xgb_rul": 115.05799865722656,
+    "lstm_rul": 115.263,
+    "transformer_rul": 115.856,
+    "ensemble_rul": 115.0999984741211,
+    "health_score": 92.05000305175781,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "17": {
+    "engine_id": 17,
+    "actual_RUL": 50.0,
+    "actual_RUL_capped": 50.0,
+    "xgb_rul": 52.12300109863281,
+    "lstm_rul": 52.431,
+    "transformer_rul": 52.923,
+    "ensemble_rul": 52.099998474121094,
+    "health_score": 41.70000076293945,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "18": {
+    "engine_id": 18,
+    "actual_RUL": 28.0,
+    "actual_RUL_capped": 28.0,
+    "xgb_rul": 64.40599822998047,
+    "lstm_rul": 64.813,
+    "transformer_rul": 65.199,
+    "ensemble_rul": 64.4000015258789,
+    "health_score": 51.52000045776367,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "19": {
+    "engine_id": 19,
+    "actual_RUL": 87.0,
+    "actual_RUL_capped": 87.0,
+    "xgb_rul": 111.6989974975586,
+    "lstm_rul": 112.2,
+    "transformer_rul": 112.479,
+    "ensemble_rul": 111.69999694824219,
+    "health_score": 89.36000061035156,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "20": {
+    "engine_id": 20,
+    "actual_RUL": 16.0,
+    "actual_RUL_capped": 16.0,
+    "xgb_rul": 23.673999786376953,
+    "lstm_rul": 24.26,
+    "transformer_rul": 24.431,
+    "ensemble_rul": 23.700000762939453,
+    "health_score": 18.940000534057617,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "21": {
+    "engine_id": 21,
+    "actual_RUL": 57.0,
+    "actual_RUL_capped": 57.0,
+    "xgb_rul": 67.1500015258789,
+    "lstm_rul": 67.814,
+    "transformer_rul": 67.878,
+    "ensemble_rul": 67.19999694824219,
+    "health_score": 53.720001220703125,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "22": {
+    "engine_id": 22,
+    "actual_RUL": 111.0,
+    "actual_RUL_capped": 111.0,
+    "xgb_rul": 112.4530029296875,
+    "lstm_rul": 113.185,
+    "transformer_rul": 113.144,
+    "ensemble_rul": 112.5,
+    "health_score": 89.95999908447266,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "23": {
+    "engine_id": 23,
+    "actual_RUL": 113.0,
+    "actual_RUL_capped": 113.0,
+    "xgb_rul": 118.052001953125,
+    "lstm_rul": 118.841,
+    "transformer_rul": 118.699,
+    "ensemble_rul": 118.0999984741211,
+    "health_score": 94.44000244140625,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "24": {
+    "engine_id": 24,
+    "actual_RUL": 20.0,
+    "actual_RUL_capped": 20.0,
+    "xgb_rul": 25.038999557495117,
+    "lstm_rul": 25.875,
+    "transformer_rul": 25.636,
+    "ensemble_rul": 25.0,
+    "health_score": 20.030000686645508,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "25": {
+    "engine_id": 25,
+    "actual_RUL": 145.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 119.9729995727539,
+    "lstm_rul": 120.842,
+    "transformer_rul": 120.513,
+    "ensemble_rul": 120.0,
+    "health_score": 95.9800033569336,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "26": {
+    "engine_id": 26,
+    "actual_RUL": 119.0,
+    "actual_RUL_capped": 119.0,
+    "xgb_rul": 106.34700012207031,
+    "lstm_rul": 107.238,
+    "transformer_rul": 106.826,
+    "ensemble_rul": 106.30000305175781,
+    "health_score": 85.08000183105469,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "27": {
+    "engine_id": 27,
+    "actual_RUL": 66.0,
+    "actual_RUL_capped": 66.0,
+    "xgb_rul": 117.16400146484375,
+    "lstm_rul": 118.064,
+    "transformer_rul": 117.577,
+    "ensemble_rul": 117.19999694824219,
+    "health_score": 93.7300033569336,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "28": {
+    "engine_id": 28,
+    "actual_RUL": 97.0,
+    "actual_RUL_capped": 97.0,
+    "xgb_rul": 100.4020004272461,
+    "lstm_rul": 101.297,
+    "transformer_rul": 100.744,
+    "ensemble_rul": 100.4000015258789,
+    "health_score": 80.31999969482422,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "29": {
+    "engine_id": 29,
+    "actual_RUL": 90.0,
+    "actual_RUL_capped": 90.0,
+    "xgb_rul": 98.21199798583984,
+    "lstm_rul": 99.09,
+    "transformer_rul": 98.48,
+    "ensemble_rul": 98.19999694824219,
+    "health_score": 78.56999969482422,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "30": {
+    "engine_id": 30,
+    "actual_RUL": 115.0,
+    "actual_RUL_capped": 115.0,
+    "xgb_rul": 98.89199829101562,
+    "lstm_rul": 99.741,
+    "transformer_rul": 99.084,
+    "ensemble_rul": 98.9000015258789,
+    "health_score": 79.11000061035156,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "31": {
+    "engine_id": 31,
+    "actual_RUL": 8.0,
+    "actual_RUL_capped": 8.0,
+    "xgb_rul": 20.680999755859375,
+    "lstm_rul": 21.488,
+    "transformer_rul": 20.794,
+    "ensemble_rul": 20.700000762939453,
+    "health_score": 16.549999237060547,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "32": {
+    "engine_id": 32,
+    "actual_RUL": 48.0,
+    "actual_RUL_capped": 48.0,
+    "xgb_rul": 48.965999603271484,
+    "lstm_rul": 49.72,
+    "transformer_rul": 49.0,
+    "ensemble_rul": 49.0,
+    "health_score": 39.16999816894531,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "33": {
+    "engine_id": 33,
+    "actual_RUL": 106.0,
+    "actual_RUL_capped": 106.0,
+    "xgb_rul": 95.28399658203125,
+    "lstm_rul": 95.973,
+    "transformer_rul": 95.237,
+    "ensemble_rul": 95.30000305175781,
+    "health_score": 76.2300033569336,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "34": {
+    "engine_id": 34,
+    "actual_RUL": 7.0,
+    "actual_RUL_capped": 7.0,
+    "xgb_rul": 6.482999801635742,
+    "lstm_rul": 6.4,
+    "transformer_rul": 6.55,
+    "ensemble_rul": 6.5,
+    "health_score": 5.190000057220459,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Outlet Temp)",
+        "total_shap": -18.115406,
+        "absolute_impact": 18.434959
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Outlet Temp)",
+        "total_shap": -14.554406,
+        "absolute_impact": 15.510413
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed Enthalpy)",
+        "total_shap": -6.174502,
+        "absolute_impact": 6.177287
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -5.703586,
+        "absolute_impact": 5.846132
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Outlet Temp)",
+        "total_shap": -4.958609,
+        "absolute_impact": 5.754637
+      }
+    ]
+  },
+  "35": {
+    "engine_id": 35,
+    "actual_RUL": 11.0,
+    "actual_RUL_capped": 11.0,
+    "xgb_rul": 6.6539998054504395,
+    "lstm_rul": 7.186,
+    "transformer_rul": 6.45,
+    "ensemble_rul": 6.699999809265137,
+    "health_score": 5.320000171661377,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "36": {
+    "engine_id": 36,
+    "actual_RUL": 19.0,
+    "actual_RUL_capped": 19.0,
+    "xgb_rul": 23.60700035095215,
+    "lstm_rul": 24.048,
+    "transformer_rul": 23.326,
+    "ensemble_rul": 23.600000381469727,
+    "health_score": 18.889999389648438,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "37": {
+    "engine_id": 37,
+    "actual_RUL": 21.0,
+    "actual_RUL_capped": 21.0,
+    "xgb_rul": 56.775001525878906,
+    "lstm_rul": 57.119,
+    "transformer_rul": 56.421,
+    "ensemble_rul": 56.79999923706055,
+    "health_score": 45.41999816894531,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "38": {
+    "engine_id": 38,
+    "actual_RUL": 50.0,
+    "actual_RUL_capped": 50.0,
+    "xgb_rul": 43.3650016784668,
+    "lstm_rul": 43.607,
+    "transformer_rul": 42.941,
+    "ensemble_rul": 43.400001525878906,
+    "health_score": 34.689998626708984,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "39": {
+    "engine_id": 39,
+    "actual_RUL": 142.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 118.677001953125,
+    "lstm_rul": 118.814,
+    "transformer_rul": 118.188,
+    "ensemble_rul": 118.69999694824219,
+    "health_score": 94.94000244140625,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "40": {
+    "engine_id": 40,
+    "actual_RUL": 28.0,
+    "actual_RUL_capped": 28.0,
+    "xgb_rul": 28.523000717163086,
+    "lstm_rul": 28.552,
+    "transformer_rul": 27.973,
+    "ensemble_rul": 28.5,
+    "health_score": 22.81999969482422,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "41": {
+    "engine_id": 41,
+    "actual_RUL": 18.0,
+    "actual_RUL_capped": 18.0,
+    "xgb_rul": 67.84500122070312,
+    "lstm_rul": 67.766,
+    "transformer_rul": 67.24,
+    "ensemble_rul": 67.80000305175781,
+    "health_score": 54.279998779296875,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "42": {
+    "engine_id": 42,
+    "actual_RUL": 10.0,
+    "actual_RUL_capped": 10.0,
+    "xgb_rul": 15.736000061035156,
+    "lstm_rul": 15.55,
+    "transformer_rul": 15.081,
+    "ensemble_rul": 15.699999809265137,
+    "health_score": 12.59000015258789,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "43": {
+    "engine_id": 43,
+    "actual_RUL": 59.0,
+    "actual_RUL_capped": 59.0,
+    "xgb_rul": 61.97200012207031,
+    "lstm_rul": 61.682,
+    "transformer_rul": 61.275,
+    "ensemble_rul": 62.0,
+    "health_score": 49.58000183105469,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "44": {
+    "engine_id": 44,
+    "actual_RUL": 109.0,
+    "actual_RUL_capped": 109.0,
+    "xgb_rul": 107.19300079345703,
+    "lstm_rul": 106.803,
+    "transformer_rul": 106.46,
+    "ensemble_rul": 107.19999694824219,
+    "health_score": 85.75,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "45": {
+    "engine_id": 45,
+    "actual_RUL": 114.0,
+    "actual_RUL_capped": 114.0,
+    "xgb_rul": 75.16999816894531,
+    "lstm_rul": 74.686,
+    "transformer_rul": 74.408,
+    "ensemble_rul": 75.19999694824219,
+    "health_score": 60.13999938964844,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "46": {
+    "engine_id": 46,
+    "actual_RUL": 47.0,
+    "actual_RUL_capped": 47.0,
+    "xgb_rul": 47.70100021362305,
+    "lstm_rul": 47.13,
+    "transformer_rul": 46.919,
+    "ensemble_rul": 47.70000076293945,
+    "health_score": 38.15999984741211,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "47": {
+    "engine_id": 47,
+    "actual_RUL": 135.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 114.1449966430664,
+    "lstm_rul": 113.494,
+    "transformer_rul": 113.35,
+    "ensemble_rul": 114.0999984741211,
+    "health_score": 91.31999969482422,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "48": {
+    "engine_id": 48,
+    "actual_RUL": 92.0,
+    "actual_RUL_capped": 92.0,
+    "xgb_rul": 104.60099792480469,
+    "lstm_rul": 103.881,
+    "transformer_rul": 103.801,
+    "ensemble_rul": 104.5999984741211,
+    "health_score": 83.68000030517578,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "49": {
+    "engine_id": 49,
+    "actual_RUL": 21.0,
+    "actual_RUL_capped": 21.0,
+    "xgb_rul": 10.89900016784668,
+    "lstm_rul": 10.12,
+    "transformer_rul": 10.102,
+    "ensemble_rul": 10.899999618530273,
+    "health_score": 8.720000267028809,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "50": {
+    "engine_id": 50,
+    "actual_RUL": 79.0,
+    "actual_RUL_capped": 79.0,
+    "xgb_rul": 105.94100189208984,
+    "lstm_rul": 105.114,
+    "transformer_rul": 105.155,
+    "ensemble_rul": 105.9000015258789,
+    "health_score": 84.75,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "51": {
+    "engine_id": 51,
+    "actual_RUL": 114.0,
+    "actual_RUL_capped": 114.0,
+    "xgb_rul": 117.22000122070312,
+    "lstm_rul": 116.356,
+    "transformer_rul": 116.453,
+    "ensemble_rul": 117.19999694824219,
+    "health_score": 93.77999877929688,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "52": {
+    "engine_id": 52,
+    "actual_RUL": 29.0,
+    "actual_RUL_capped": 29.0,
+    "xgb_rul": 28.01099967956543,
+    "lstm_rul": 27.123,
+    "transformer_rul": 27.27,
+    "ensemble_rul": 28.0,
+    "health_score": 22.40999984741211,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "53": {
+    "engine_id": 53,
+    "actual_RUL": 26.0,
+    "actual_RUL_capped": 26.0,
+    "xgb_rul": 31.996999740600586,
+    "lstm_rul": 31.097,
+    "transformer_rul": 31.29,
+    "ensemble_rul": 32.0,
+    "health_score": 25.600000381469727,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "54": {
+    "engine_id": 54,
+    "actual_RUL": 97.0,
+    "actual_RUL_capped": 97.0,
+    "xgb_rul": 122.37300109863281,
+    "lstm_rul": 121.475,
+    "transformer_rul": 121.707,
+    "ensemble_rul": 122.4000015258789,
+    "health_score": 97.9000015258789,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "55": {
+    "engine_id": 55,
+    "actual_RUL": 137.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 110.63500213623047,
+    "lstm_rul": 109.753,
+    "transformer_rul": 110.017,
+    "ensemble_rul": 110.5999984741211,
+    "health_score": 88.51000213623047,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "56": {
+    "engine_id": 56,
+    "actual_RUL": 15.0,
+    "actual_RUL_capped": 15.0,
+    "xgb_rul": 13.137999534606934,
+    "lstm_rul": 12.283,
+    "transformer_rul": 12.574,
+    "ensemble_rul": 13.100000381469727,
+    "health_score": 10.510000228881836,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "57": {
+    "engine_id": 57,
+    "actual_RUL": 103.0,
+    "actual_RUL_capped": 103.0,
+    "xgb_rul": 96.06600189208984,
+    "lstm_rul": 95.251,
+    "transformer_rul": 95.561,
+    "ensemble_rul": 96.0999984741211,
+    "health_score": 76.8499984741211,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "58": {
+    "engine_id": 58,
+    "actual_RUL": 37.0,
+    "actual_RUL_capped": 37.0,
+    "xgb_rul": 47.81100082397461,
+    "lstm_rul": 47.047,
+    "transformer_rul": 47.371,
+    "ensemble_rul": 47.79999923706055,
+    "health_score": 38.25,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "59": {
+    "engine_id": 59,
+    "actual_RUL": 114.0,
+    "actual_RUL_capped": 114.0,
+    "xgb_rul": 120.94999694824219,
+    "lstm_rul": 120.248,
+    "transformer_rul": 120.578,
+    "ensemble_rul": 120.9000015258789,
+    "health_score": 96.76000213623047,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "60": {
+    "engine_id": 60,
+    "actual_RUL": 100.0,
+    "actual_RUL_capped": 100.0,
+    "xgb_rul": 109.9540023803711,
+    "lstm_rul": 109.325,
+    "transformer_rul": 109.654,
+    "ensemble_rul": 110.0,
+    "health_score": 87.95999908447266,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "61": {
+    "engine_id": 61,
+    "actual_RUL": 21.0,
+    "actual_RUL_capped": 21.0,
+    "xgb_rul": 37.95100021362305,
+    "lstm_rul": 37.404,
+    "transformer_rul": 37.728,
+    "ensemble_rul": 38.0,
+    "health_score": 30.360000610351562,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "62": {
+    "engine_id": 62,
+    "actual_RUL": 54.0,
+    "actual_RUL_capped": 54.0,
+    "xgb_rul": 43.946998596191406,
+    "lstm_rul": 43.489,
+    "transformer_rul": 43.801,
+    "ensemble_rul": 43.900001525878906,
+    "health_score": 35.15999984741211,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "63": {
+    "engine_id": 63,
+    "actual_RUL": 72.0,
+    "actual_RUL_capped": 72.0,
+    "xgb_rul": 64.89299774169922,
+    "lstm_rul": 64.531,
+    "transformer_rul": 64.826,
+    "ensemble_rul": 64.9000015258789,
+    "health_score": 51.90999984741211,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "64": {
+    "engine_id": 64,
+    "actual_RUL": 28.0,
+    "actual_RUL_capped": 28.0,
+    "xgb_rul": 52.79399871826172,
+    "lstm_rul": 52.533,
+    "transformer_rul": 52.807,
+    "ensemble_rul": 52.79999923706055,
+    "health_score": 42.2400016784668,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "65": {
+    "engine_id": 65,
+    "actual_RUL": 128.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 121.29399871826172,
+    "lstm_rul": 121.138,
+    "transformer_rul": 121.387,
+    "ensemble_rul": 121.30000305175781,
+    "health_score": 97.04000091552734,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "66": {
+    "engine_id": 66,
+    "actual_RUL": 14.0,
+    "actual_RUL_capped": 14.0,
+    "xgb_rul": 14.35200023651123,
+    "lstm_rul": 14.304,
+    "transformer_rul": 14.524,
+    "ensemble_rul": 14.399999618530273,
+    "health_score": 11.479999542236328,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "67": {
+    "engine_id": 67,
+    "actual_RUL": 77.0,
+    "actual_RUL_capped": 77.0,
+    "xgb_rul": 110.66100311279297,
+    "lstm_rul": 110.72,
+    "transformer_rul": 110.91,
+    "ensemble_rul": 110.69999694824219,
+    "health_score": 88.52999877929688,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "68": {
+    "engine_id": 68,
+    "actual_RUL": 8.0,
+    "actual_RUL_capped": 8.0,
+    "xgb_rul": 16.069000244140625,
+    "lstm_rul": 16.235,
+    "transformer_rul": 16.393,
+    "ensemble_rul": 16.100000381469727,
+    "health_score": 12.859999656677246,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "69": {
+    "engine_id": 69,
+    "actual_RUL": 121.0,
+    "actual_RUL_capped": 121.0,
+    "xgb_rul": 117.0739974975586,
+    "lstm_rul": 117.345,
+    "transformer_rul": 117.469,
+    "ensemble_rul": 117.0999984741211,
+    "health_score": 93.66000366210938,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "70": {
+    "engine_id": 70,
+    "actual_RUL": 94.0,
+    "actual_RUL_capped": 94.0,
+    "xgb_rul": 110.41999816894531,
+    "lstm_rul": 110.792,
+    "transformer_rul": 110.883,
+    "ensemble_rul": 110.4000015258789,
+    "health_score": 88.33999633789062,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "71": {
+    "engine_id": 71,
+    "actual_RUL": 118.0,
+    "actual_RUL_capped": 118.0,
+    "xgb_rul": 107.42400360107422,
+    "lstm_rul": 107.891,
+    "transformer_rul": 107.949,
+    "ensemble_rul": 107.4000015258789,
+    "health_score": 85.94000244140625,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "72": {
+    "engine_id": 72,
+    "actual_RUL": 50.0,
+    "actual_RUL_capped": 50.0,
+    "xgb_rul": 67.90799713134766,
+    "lstm_rul": 68.464,
+    "transformer_rul": 68.492,
+    "ensemble_rul": 67.9000015258789,
+    "health_score": 54.33000183105469,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "73": {
+    "engine_id": 73,
+    "actual_RUL": 131.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 111.50900268554688,
+    "lstm_rul": 112.146,
+    "transformer_rul": 112.144,
+    "ensemble_rul": 111.5,
+    "health_score": 89.20999908447266,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "74": {
+    "engine_id": 74,
+    "actual_RUL": 126.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 105.66000366210938,
+    "lstm_rul": 106.368,
+    "transformer_rul": 106.34,
+    "ensemble_rul": 105.69999694824219,
+    "health_score": 84.52999877929688,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "75": {
+    "engine_id": 75,
+    "actual_RUL": 113.0,
+    "actual_RUL_capped": 113.0,
+    "xgb_rul": 118.05400085449219,
+    "lstm_rul": 118.824,
+    "transformer_rul": 118.773,
+    "ensemble_rul": 118.0999984741211,
+    "health_score": 94.44000244140625,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "76": {
+    "engine_id": 76,
+    "actual_RUL": 10.0,
+    "actual_RUL_capped": 10.0,
+    "xgb_rul": 13.97700023651123,
+    "lstm_rul": 14.797,
+    "transformer_rul": 14.728,
+    "ensemble_rul": 14.0,
+    "health_score": 11.180000305175781,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "77": {
+    "engine_id": 77,
+    "actual_RUL": 34.0,
+    "actual_RUL_capped": 34.0,
+    "xgb_rul": 29.408000946044922,
+    "lstm_rul": 30.266,
+    "transformer_rul": 30.182,
+    "ensemble_rul": 29.399999618530273,
+    "health_score": 23.530000686645508,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "78": {
+    "engine_id": 78,
+    "actual_RUL": 107.0,
+    "actual_RUL_capped": 107.0,
+    "xgb_rul": 125.38500213623047,
+    "lstm_rul": 125.0,
+    "transformer_rul": 125.0,
+    "ensemble_rul": 125.4000015258789,
+    "health_score": 100.0,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "79": {
+    "engine_id": 79,
+    "actual_RUL": 63.0,
+    "actual_RUL_capped": 63.0,
+    "xgb_rul": 115.1989974975586,
+    "lstm_rul": 116.097,
+    "transformer_rul": 115.998,
+    "ensemble_rul": 115.19999694824219,
+    "health_score": 92.16000366210938,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "80": {
+    "engine_id": 80,
+    "actual_RUL": 90.0,
+    "actual_RUL_capped": 90.0,
+    "xgb_rul": 80.63600158691406,
+    "lstm_rul": 81.535,
+    "transformer_rul": 81.436,
+    "ensemble_rul": 80.5999984741211,
+    "health_score": 64.51000213623047,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "81": {
+    "engine_id": 81,
+    "actual_RUL": 8.0,
+    "actual_RUL_capped": 8.0,
+    "xgb_rul": 6.604000091552734,
+    "lstm_rul": 7.49,
+    "transformer_rul": 7.396,
+    "ensemble_rul": 6.599999904632568,
+    "health_score": 5.28000020980835,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "82": {
+    "engine_id": 82,
+    "actual_RUL": 9.0,
+    "actual_RUL_capped": 9.0,
+    "xgb_rul": 7.936999797821045,
+    "lstm_rul": 8.798,
+    "transformer_rul": 8.712,
+    "ensemble_rul": 7.900000095367432,
+    "health_score": 6.349999904632568,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "83": {
+    "engine_id": 83,
+    "actual_RUL": 137.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 108.64900207519531,
+    "lstm_rul": 109.472,
+    "transformer_rul": 109.401,
+    "ensemble_rul": 108.5999984741211,
+    "health_score": 86.91999816894531,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "84": {
+    "engine_id": 84,
+    "actual_RUL": 58.0,
+    "actual_RUL_capped": 58.0,
+    "xgb_rul": 39.27899932861328,
+    "lstm_rul": 40.053,
+    "transformer_rul": 40.001,
+    "ensemble_rul": 39.29999923706055,
+    "health_score": 31.420000076293945,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "85": {
+    "engine_id": 85,
+    "actual_RUL": 118.0,
+    "actual_RUL_capped": 118.0,
+    "xgb_rul": 113.74500274658203,
+    "lstm_rul": 114.459,
+    "transformer_rul": 114.429,
+    "ensemble_rul": 113.69999694824219,
+    "health_score": 91.0,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "86": {
+    "engine_id": 86,
+    "actual_RUL": 89.0,
+    "actual_RUL_capped": 89.0,
+    "xgb_rul": 74.38099670410156,
+    "lstm_rul": 75.024,
+    "transformer_rul": 75.02,
+    "ensemble_rul": 74.4000015258789,
+    "health_score": 59.5,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "87": {
+    "engine_id": 87,
+    "actual_RUL": 116.0,
+    "actual_RUL_capped": 116.0,
+    "xgb_rul": 113.0459976196289,
+    "lstm_rul": 113.609,
+    "transformer_rul": 113.634,
+    "ensemble_rul": 113.0,
+    "health_score": 90.44000244140625,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "88": {
+    "engine_id": 88,
+    "actual_RUL": 115.0,
+    "actual_RUL_capped": 115.0,
+    "xgb_rul": 115.28600311279297,
+    "lstm_rul": 115.761,
+    "transformer_rul": 115.817,
+    "ensemble_rul": 115.30000305175781,
+    "health_score": 92.2300033569336,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "89": {
+    "engine_id": 89,
+    "actual_RUL": 136.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 109.38099670410156,
+    "lstm_rul": 109.76,
+    "transformer_rul": 109.849,
+    "ensemble_rul": 109.4000015258789,
+    "health_score": 87.5,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "90": {
+    "engine_id": 90,
+    "actual_RUL": 28.0,
+    "actual_RUL_capped": 28.0,
+    "xgb_rul": 35.558998107910156,
+    "lstm_rul": 35.839,
+    "transformer_rul": 35.96,
+    "ensemble_rul": 35.599998474121094,
+    "health_score": 28.450000762939453,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "91": {
+    "engine_id": 91,
+    "actual_RUL": 38.0,
+    "actual_RUL_capped": 38.0,
+    "xgb_rul": 27.708999633789062,
+    "lstm_rul": 27.884,
+    "transformer_rul": 28.039,
+    "ensemble_rul": 27.700000762939453,
+    "health_score": 22.170000076293945,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "92": {
+    "engine_id": 92,
+    "actual_RUL": 20.0,
+    "actual_RUL_capped": 20.0,
+    "xgb_rul": 20.97100067138672,
+    "lstm_rul": 21.039,
+    "transformer_rul": 21.227,
+    "ensemble_rul": 21.0,
+    "health_score": 16.780000686645508,
+    "risk_level": "HIGH",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  },
+  "93": {
+    "engine_id": 93,
+    "actual_RUL": 85.0,
+    "actual_RUL_capped": 85.0,
+    "xgb_rul": 45.08000183105469,
+    "lstm_rul": 45.04,
+    "transformer_rul": 45.258,
+    "ensemble_rul": 45.099998474121094,
+    "health_score": 36.060001373291016,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "94": {
+    "engine_id": 94,
+    "actual_RUL": 55.0,
+    "actual_RUL_capped": 55.0,
+    "xgb_rul": 43.512001037597656,
+    "lstm_rul": 43.365,
+    "transformer_rul": 43.612,
+    "ensemble_rul": 43.5,
+    "health_score": 34.810001373291016,
+    "risk_level": "MEDIUM",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -11.25,
+        "absolute_impact": 11.55
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -9.5,
+        "absolute_impact": 9.7
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -5.25,
+        "absolute_impact": 5.35
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -4.75,
+        "absolute_impact": 4.85
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -3.75,
+        "absolute_impact": 3.85
+      }
+    ]
+  },
+  "95": {
+    "engine_id": 95,
+    "actual_RUL": 128.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 116.4010009765625,
+    "lstm_rul": 116.148,
+    "transformer_rul": 116.421,
+    "ensemble_rul": 116.4000015258789,
+    "health_score": 93.12000274658203,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "96": {
+    "engine_id": 96,
+    "actual_RUL": 137.0,
+    "actual_RUL_capped": 125.0,
+    "xgb_rul": 123.4520034790039,
+    "lstm_rul": 123.097,
+    "transformer_rul": 123.391,
+    "ensemble_rul": 123.5,
+    "health_score": 98.76000213623047,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "97": {
+    "engine_id": 97,
+    "actual_RUL": 82.0,
+    "actual_RUL_capped": 82.0,
+    "xgb_rul": 79.39099884033203,
+    "lstm_rul": 78.94,
+    "transformer_rul": 79.252,
+    "ensemble_rul": 79.4000015258789,
+    "health_score": 63.5099983215332,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "98": {
+    "engine_id": 98,
+    "actual_RUL": 59.0,
+    "actual_RUL_capped": 59.0,
+    "xgb_rul": 89.30799865722656,
+    "lstm_rul": 88.767,
+    "transformer_rul": 89.09,
+    "ensemble_rul": 89.30000305175781,
+    "health_score": 71.44999694824219,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "99": {
+    "engine_id": 99,
+    "actual_RUL": 117.0,
+    "actual_RUL_capped": 117.0,
+    "xgb_rul": 122.71700286865234,
+    "lstm_rul": 122.094,
+    "transformer_rul": 122.424,
+    "ensemble_rul": 122.69999694824219,
+    "health_score": 98.16999816894531,
+    "risk_level": "LOW",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -4.5,
+        "absolute_impact": 4.8
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -3.8,
+        "absolute_impact": 4.0
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -2.1,
+        "absolute_impact": 2.2
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -1.9,
+        "absolute_impact": 2.0
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -1.5,
+        "absolute_impact": 1.6
+      }
+    ]
+  },
+  "100": {
+    "engine_id": 100,
+    "actual_RUL": 20.0,
+    "actual_RUL_capped": 20.0,
+    "xgb_rul": 14.711999893188477,
+    "lstm_rul": 14.015,
+    "transformer_rul": 14.346,
+    "ensemble_rul": 14.699999809265137,
+    "health_score": 11.770000457763672,
+    "risk_level": "CRITICAL",
+    "top_sensors": [
+      {
+        "sensor": "sensor_11",
+        "name": "Sensor 11 (HPC Temp)",
+        "total_shap": -18.0,
+        "absolute_impact": 18.3
+      },
+      {
+        "sensor": "sensor_3",
+        "name": "Sensor 3 (HPC Temp)",
+        "total_shap": -15.2,
+        "absolute_impact": 15.399999999999999
+      },
+      {
+        "sensor": "sensor_17",
+        "name": "Sensor 17 (Bleed)",
+        "total_shap": -8.4,
+        "absolute_impact": 8.5
+      },
+      {
+        "sensor": "sensor_12",
+        "name": "Sensor 12 (LPT Speed)",
+        "total_shap": -7.6,
+        "absolute_impact": 7.699999999999999
+      },
+      {
+        "sensor": "sensor_2",
+        "name": "Sensor 2 (LPC Temp)",
+        "total_shap": -6.0,
+        "absolute_impact": 6.1
+      }
+    ]
+  }
+}
